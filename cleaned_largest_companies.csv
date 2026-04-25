@@ -1,0 +1,101 @@
+rank,name,industry,revenue_usd_millions,revenue_growth,employees,city,state
+1,walmart,retail,680985,5.1,2100000,bentonville,arkansas
+2,amazon,retail and cloud computing,637959,11.0,1556000,seattle,washington
+3,unitedhealth group,healthcare,400278,7.7,400000,minnetonka,minnesota
+4,apple,technology,391035,2.0,164000,cupertino,california
+5,cvs health,healthcare,372809,4.2,259500,woonsocket,rhode island
+6,berkshire hathaway,conglomerate,371433,1.9,392400,omaha,nebraska
+7,alphabet,technology and cloud computing,350018,13.9,183323,mountain view,california
+8,exxon mobil,petroleum,349595,1.5,60900,spring,texas
+9,mckesson corporation,healthcare,308951,11.7,48000,irving,texas
+10,cencora,pharmacy wholesale,293959,12.1,44000,conshohocken,pennsylvania
+11,jpmorgan chase,financials,278906,16.5,317233,new york city,new york
+12,costco wholesale,retail,254453,5.0,333000,issaquah,washington
+13,cigna,health insurance,247121,26.6,72398,bloomfield,connecticut
+14,microsoft,technology and cloud computing,245122,15.7,228000,redmond,washington
+15,cardinal health,healthcare,226827,10.6,48411,dublin,ohio
+16,chevron,petroleum,202792,0.9,45298,houston,texas
+17,bank of america,financials,192434,11.9,213193,charlotte,north carolina
+18,general motors,automotive,187442,9.1,162000,detroit,michigan
+19,ford motor,automotive,184992,5.0,171000,dearborn,michigan
+20,elevance health,healthcare,177011,3.3,103679,indianapolis,indiana
+21,citigroup,financials,170757,8.9,227855,new york city,new york
+22,meta platforms,technology,164501,21.9,74067,menlo park,california
+23,centene,healthcare,163071,5.9,60500,st. louis,missouri
+24,the home depot,retail,159514,4.5,470100,atlanta,georgia
+25,fannie mae,financials,152670,8.1,8200,washington,d.c.
+26,walgreens boots alliance,pharmaceutical,147658,6.2,252500,deerfield,illinois
+27,kroger,retail,147123,-1.9,409000,cincinnati,ohio
+28,phillips 66,petroleum,145496,-2.9,13200,houston,texas
+29,marathon petroleum,petroleum,140412,-6.6,18300,findlay,ohio
+30,verizon communications,telecommunications,134788,0.6,99600,new york city,new york
+31,nvidia,technology,130497,114.2,36000,santa clara,california
+32,goldman sachs group,financials,126853,17.0,46500,new york city,new york
+33,wells fargo,financials,125397,8.7,217502,san francisco,california
+34,valero energy,petroleum,123974,-10.8,9910,san antonio,texas
+35,comcast,telecommunications,123731,1.8,182000,philadelphia,pennsylvania
+36,state farm insurance,financials,122951,18.0,67381,bloomington,illinois
+37,at&t,conglomerate and telecommunications,122336,-0.1,140990,dallas,texas
+38,freddie mac,financials,122052,13.0,8090,mclean,virginia
+39,humana,health insurance,117761,10.7,65680,louisville,kentucky
+40,morgan stanley,financials,107285,11.5,80478,new york city,new york
+41,target,retail,106566,-0.8,440000,minneapolis,minnesota
+42,stonex group,financials,99888,64.1,4500,new york city,new york
+43,tesla,automotive and energy,97690,0.9,125665,austin,texas
+44,dell technologies,technology,95567,8.1,108000,round rock,texas
+45,pepsico,beverage,91854,0.4,319000,purchase,new york
+46,walt disney,media,91361,2.8,205040,burbank,california
+47,united parcel service,transportation,91070,0.1,372180,atlanta,georgia
+48,johnson & johnson,pharmaceutical,88821,-6.7,138100,new brunswick,new jersey
+49,fedex,transportation,87693,-2.7,422100,memphis,tennessee
+50,archer daniels midland,food industry,85530,-8.9,43213,chicago,illinois
+51,procter & gamble,consumer products manufacturing,84039,2.5,108000,cincinnati,ohio
+52,lowe's,retail,83674,-3.1,215500,mooresville,north carolina
+53,energy transfer partners,petroleum,82671,5.2,16248,dallas,texas
+54,rtx,aerospace and defense,80739,17.1,186000,arlington county,virginia
+55,albertsons,retail,79238,2.0,196650,boise,idaho
+56,sysco,food processing,78844,3.3,76000,houston,texas
+57,progressive,insurance,75372,21.4,66308,mayfield village,ohio
+58,american express,financials,74201,10.1,75100,new york city,new york
+59,lockheed martin,aerospace and defense,71043,5.1,121000,bethesda,maryland
+60,metlife,financials,70986,6.1,45000,new york city,new york
+61,hca healthcare,healthcare,70603,8.7,271000,nashville,tennessee
+62,prudential financial,financials,70405,30.4,37936,newark,new jersey
+63,boeing,aerospace and defense,66517,-14.5,172000,arlington county,virginia
+64,caterpillar,machinery,64809,-3.4,112900,irving,texas
+65,merck,pharmaceutical industry,64168,6.7,74000,kenilworth,new jersey
+66,allstate,insurance,64106,12.3,55200,northfield township,illinois
+67,pfizer,pharmaceutical industry,63627,8.8,81000,new york city,new york
+68,ibm,technology and cloud computing,62753,1.4,284500,armonk,new york
+69,new york life insurance company,insurance,62639,15.3,15131,new york city,new york
+70,delta air lines,airline,61643,6.2,103000,atlanta,georgia
+71,publix super markets,retail,60177,4.6,255000,lakeland,florida
+72,nationwide mutual insurance company,financials,58646,7.4,22453,columbus,ohio
+73,td synnex,information technology,58452,1.6,25750,clearwater,florida
+74,united airlines holdings,airline,57063,6.2,107300,chicago,illinois
+75,conocophillips,petroleum,56953,-2.8,11800,houston,texas
+76,tjx,retail,56360,4.0,364000,framingham,massachusetts
+77,abbvie,pharmaceutical,56334,3.7,55000,lake bluff,illinois
+78,enterprise products partners,petroleum,56219,13.1,7800,houston,texas
+79,charter communications,telecommunications,55085,0.9,94500,stamford,connecticut
+80,performance food group,food processing,54681,2.5,36815,richmond,virginia
+81,american airlines group,airline,54211,2.7,133300,fort worth,texas
+82,capital one financial,financials,53938,9.0,52600,tysons,virginia
+83,cisco systems,telecom hardware manufacturing,53803,-5.6,90400,san jose,california
+84,hp,technology,53559,-0.3,58000,palo alto,california
+85,tyson foods,food processing,53309,0.8,138000,springdale,arkansas
+86,intel,technology,53101,-2.1,108900,santa clara,california
+87,oracle,technology,52961,6.0,159000,austin,texas
+88,broadcom,technology,52432,46.4,37000,palo alto,california
+89,deere,agriculture manufacturing,51716,-15.6,55524,moline,illinois
+90,nike,apparel,51361,0.3,78400,beaverton,oregon
+91,liberty mutual insurance group,insurance,50429,-4.1,40000,boston,massachusetts
+92,plains gp holdings,petroleum,50073,2.8,4200,houston,texas
+93,usaa,insurance,48560,14.3,38018,san antonio,texas
+94,bristol-myers squibb,pharmaceutical,48300,7.3,34100,new york city,new york
+95,ingram micro holding,technology,47984,-0.1,26125,irvine,california
+96,general dynamics,aerospace and defense,47716,12.9,117000,reston,virginia
+97,coca-cola,beverage,47061,2.9,69700,atlanta,georgia
+98,tiaa,financials,46946,2.6,15623,new york city,new york
+99,travelers,insurance,46423,12.2,34000,new york city,new york
+100,eli lilly,pharmaceutical,45043,32.0,47000,indianapolis,indiana
